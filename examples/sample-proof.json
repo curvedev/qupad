@@ -1,0 +1,10 @@
+{
+  "creator": "HWza1M9Ut1mSoAe5vPEWFNK1qwJhRhxrqLiTA6hwx39v",
+  "nonce": "2cdf80a9cb4f589c421793d03e4b2768",
+  "quoteMint": "So11111111111111111111111111111111111111112",
+  "mint": "CoVQDiNc27PotiCuNH93GQM7X2zPXZnaARGeVw9XxoaD",
+  "metadata": "urn:qupad:sample:phase-sample-47",
+  "metadataHash": "bd52d2cc5b6a59a38b8ac2a09e31b8da64c2407eedb583dbc552e69c64fb3baf",
+  "target": "af5",
+  "digest": "b0c3e125c75221333a4a68eeaa1a638a83399a9bdd7791e12821eedeb4e3b4b1"
+}

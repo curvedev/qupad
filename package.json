@@ -1,0 +1,16 @@
+{
+  "name": "qupad-mint-proof",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "verify": "node verify.mjs"
+  },
+  "dependencies": {
+    "@noble/curves": "1.9.7",
+    "bs58": "6.0.0"
+  }
+}
